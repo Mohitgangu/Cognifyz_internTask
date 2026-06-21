@@ -12,6 +12,7 @@ async function github() {
         parent.innerHTML = "";
 
         for(let user of data) {
+            
             const element = document.createElement("div");
             element.classList.add("user");
 
